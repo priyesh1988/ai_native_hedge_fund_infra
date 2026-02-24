@@ -1,0 +1,20 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ai-hedge-fund
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: ai-hedge-fund
+  template:
+    metadata:
+      labels:
+        app: ai-hedge-fund
+    spec:
+      containers:
+      - name: api
+        image: ai-hedge-fund:latest
+        ports:
+        - containerPort: 8000

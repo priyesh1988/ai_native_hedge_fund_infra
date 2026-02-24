@@ -1,0 +1,10 @@
+
+replicaCount: 2
+
+image:
+  repository: ai-hedge-fund
+  tag: latest
+
+service:
+  type: ClusterIP
+  port: 8000
